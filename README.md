@@ -1,2 +1,1 @@
-# adp
-this my now porrfoilo
+With this program, it is possible to send unlimited login codes to any phone number on Telegram and restrict access to that number. Thanks
